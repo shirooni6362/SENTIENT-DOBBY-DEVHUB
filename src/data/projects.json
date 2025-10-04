@@ -1,0 +1,142 @@
+{
+  "version": "1.0",
+  "schemaVersion": "1.0",
+  "metadata": {
+    "totalProjects": 5,
+    "lastUpdated": "2025-03-15T10:00:00Z",
+    "activeBuilders": 5,
+    "categoryCounts": {
+      "tools": 2,
+      "educational": 1,
+      "bots": 1,
+      "games": 1
+    }
+  },
+  "projects": [
+    {
+      "id": "1",
+      "name": "Dobby AI Rephraser",
+      "creator": "Alex K",
+      "description": "A text rephrasing tool that works on Windows and allows users to rephrase selected text in any app into six different styles.",
+      "category": "tools",
+      "tags": ["Windows", "Text Processing", "Productivity"],
+      "techStack": ["Python", "Dobby-70B", "PyQt"],
+      "difficulty": "beginner",
+      "estimatedTime": "1-2 weeks",
+      "dateCreated": "2025-07-15",
+      "links": {
+        "github": "https://github.com/0xalexkxk/-dobby-ai-rephraser/",
+        "demo": null,
+        "twitter": null
+      },
+      "stats": {
+        "views": 245,
+        "githubStars": 12,
+        "forks": 3
+      },
+      "framework": "pure-api",
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "2",
+      "name": "Sentient HUB",
+      "creator": "Chriswilder",
+      "description": "An unofficial tool that provides curated lessons based on Sentient's documentation to help onboard and retain users.",
+      "category": "educational",
+      "tags": ["Documentation", "Learning", "Community"],
+      "techStack": ["React", "Tailwind", "Netlify"],
+      "difficulty": "intermediate",
+      "estimatedTime": "2-3 weeks",
+      "dateCreated": "2025-08-04",
+      "links": {
+        "github": null,
+        "demo": "https://sentienthub.netlify.app/why",
+        "twitter": null
+      },
+      "stats": {
+        "views": 892,
+        "githubStars": 0,
+        "forks": 0
+      },
+      "framework": "none",
+      "status": "active",
+      "featured": true
+    },
+    {
+      "id": "3",
+      "name": "Discord Bot",
+      "creator": "hsn",
+      "description": "A Discord bot using the Dobby-70B model with tweaked prompts for a friendlier tone and per-user rate limiting.",
+      "category": "bots",
+      "tags": ["Discord", "Bot", "Community"],
+      "techStack": ["JavaScript", "Discord.js", "Dobby-70B", "Fireworks API"],
+      "difficulty": "intermediate",
+      "estimatedTime": "2-3 weeks",
+      "dateCreated": "2025-06-20",
+      "links": {
+        "github": "https://github.com/hsnasln/dobby-ai-discord-bot",
+        "demo": null,
+        "twitter": "https://x.com/hsnasln85/status/1932573636587647446"
+      },
+      "stats": {
+        "views": 567,
+        "githubStars": 23,
+        "forks": 8
+      },
+      "framework": "pure-api",
+      "status": "active",
+      "featured": true
+    },
+    {
+      "id": "4",
+      "name": "Dobby Meme Master",
+      "creator": "webdev0852",
+      "description": "A website that uses the dobby-unhinged-llama-3370b model to generate memes based on templates.",
+      "category": "creative",
+      "tags": ["Memes", "Entertainment", "Web App"],
+      "techStack": ["React", "Dobby-70B", "Vercel"],
+      "difficulty": "beginner",
+      "estimatedTime": "1 week",
+      "dateCreated": "2025-08-20",
+      "links": {
+        "github": "https://github.com/programmerer1/dobby-meme-master",
+        "demo": null,
+        "twitter": "https://x.com/webstudiolink/status/1957448776525779143"
+      },
+      "stats": {
+        "views": 124,
+        "githubStars": 5,
+        "forks": 2
+      },
+      "framework": "pure-api",
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "5",
+      "name": "Jumper Dobby",
+      "creator": "crpbase",
+      "description": "A game inspired by Dobby's energy, where the player jumps from platform to platform.",
+      "category": "games",
+      "tags": ["Game", "Entertainment", "JavaScript"],
+      "techStack": ["JavaScript", "HTML5 Canvas"],
+      "difficulty": "beginner",
+      "estimatedTime": "1 week",
+      "dateCreated": "2025-07-10",
+      "links": {
+        "github": null,
+        "demo": null,
+        "twitter": "https://x.com/CrpBase/status/1943686585913925974"
+      },
+      "stats": {
+        "views": 342,
+        "githubStars": 0,
+        "forks": 0
+      },
+      "framework": "none",
+      "status": "active",
+      "featured": false
+    }
+  ]
+}

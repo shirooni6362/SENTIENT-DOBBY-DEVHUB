@@ -1,0 +1,192 @@
+{
+  "categories": [
+    {
+      "id": "getting-started",
+      "name": "Getting Started",
+      "icon": "🎓",
+      "description": "New to Sentient? Start here",
+      "resources": [
+        {
+          "id": "official-docs",
+          "title": "Official Documentation",
+          "description": "Complete guide to the Sentient ecosystem and all available tools",
+          "url": "https://www.sentient.xyz",
+          "type": "documentation",
+          "views": 2340,
+          "difficulty": "beginner",
+          "estimatedTime": "30 min read",
+          "isNew": false,
+          "isPopular": true
+        },
+        {
+          "id": "builder-program",
+          "title": "Sentient Builder Program",
+          "description": "Apply for compute credits, mentorship, and support for your projects",
+          "url": "https://www.sentient.xyz/builder-program",
+          "type": "program",
+          "views": 1876,
+          "difficulty": "beginner",
+          "estimatedTime": "10 min",
+          "isNew": false,
+          "isPopular": true
+        },
+        {
+          "id": "fireworks-api",
+          "title": "Fireworks AI API Docs",
+          "description": "Learn how to use the Fireworks API to access Dobby-70B model",
+          "url": "https://docs.fireworks.ai",
+          "type": "documentation",
+          "views": 1523,
+          "difficulty": "beginner",
+          "estimatedTime": "20 min read",
+          "isNew": false,
+          "isPopular": true
+        }
+      ]
+    },
+    {
+      "id": "frameworks",
+      "name": "Frameworks & Tools",
+      "icon": "⚙️",
+      "description": "Build with Sentient's powerful frameworks",
+      "resources": [
+        {
+          "id": "agent-framework",
+          "title": "Sentient Agent Framework",
+          "description": "Build intelligent agents with ease using our official framework",
+          "url": "https://github.com/sentient-agi/Sentient-Agent-Framework",
+          "type": "framework",
+          "views": 1834,
+          "difficulty": "beginner",
+          "estimatedTime": "1 hour",
+          "isNew": false,
+          "isPopular": true
+        },
+        {
+          "id": "roma-framework",
+          "title": "ROMA Framework",
+          "description": "Recursive Open-source Multi-Agent framework for complex AI systems",
+          "url": "https://github.com/sentient-agi/ROMA",
+          "type": "framework",
+          "views": 1456,
+          "difficulty": "advanced",
+          "estimatedTime": "2 hours",
+          "isNew": false,
+          "isPopular": true
+        },
+        {
+          "id": "opendeepsearch",
+          "title": "OpenDeepSearch",
+          "description": "Advanced search capabilities for AI agents",
+          "url": "https://github.com/sentient-agi/OpenDeepSearch",
+          "type": "framework",
+          "views": 892,
+          "difficulty": "intermediate",
+          "estimatedTime": "1 hour",
+          "isNew": false,
+          "isPopular": false
+        },
+        {
+          "id": "social-agent",
+          "title": "Sentient Social Agent",
+          "description": "Build social media agents that can interact autonomously",
+          "url": "https://github.com/sentient-agi/Sentient-Social-Agent",
+          "type": "framework",
+          "views": 734,
+          "difficulty": "intermediate",
+          "estimatedTime": "1.5 hours",
+          "isNew": true,
+          "isPopular": false
+        }
+      ]
+    },
+    {
+      "id": "guides",
+      "name": "Guides & Tutorials",
+      "icon": "📖",
+      "description": "Step-by-step tutorials from the community",
+      "resources": [
+        {
+          "id": "roma-windows",
+          "title": "Install ROMA on Windows",
+          "description": "Complete guide to setting up ROMA framework without a VPS",
+          "url": "https://github.com/kasnadoona5/ROMA_sentient",
+          "type": "tutorial",
+          "views": 1234,
+          "difficulty": "intermediate",
+          "estimatedTime": "45 min",
+          "isNew": false,
+          "isPopular": true
+        },
+        {
+          "id": "react-patterns",
+          "title": "React Integration Patterns",
+          "description": "Best practices for integrating Dobby AI into React applications",
+          "url": "https://x.com/IKucheriavykh/status/1958063888836030588",
+          "type": "tutorial",
+          "views": 867,
+          "difficulty": "intermediate",
+          "estimatedTime": "30 min",
+          "isNew": false,
+          "isPopular": false
+        },
+        {
+          "id": "api-key-guide",
+          "title": "Getting Your API Key",
+          "description": "Quick guide on obtaining and securing your Fireworks API key",
+          "url": "https://docs.fireworks.ai/getting-started",
+          "type": "tutorial",
+          "views": 1567,
+          "difficulty": "beginner",
+          "estimatedTime": "5 min",
+          "isNew": false,
+          "isPopular": true
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "name": "Community",
+      "icon": "👥",
+      "description": "Connect with other builders",
+      "resources": [
+        {
+          "id": "discord",
+          "title": "Discord Community",
+          "description": "Join our active Discord server for support and discussions",
+          "url": "https://discord.gg/sentient",
+          "type": "community",
+          "views": 3421,
+          "difficulty": "beginner",
+          "estimatedTime": "Always active",
+          "isNew": false,
+          "isPopular": true
+        },
+        {
+          "id": "github",
+          "title": "GitHub Organization",
+          "description": "Explore our open-source repositories and contribute",
+          "url": "https://github.com/sentient-agi",
+          "type": "community",
+          "views": 2145,
+          "difficulty": "beginner",
+          "estimatedTime": "Browse anytime",
+          "isNew": false,
+          "isPopular": true
+        },
+        {
+          "id": "sentient-hub",
+          "title": "Sentient HUB",
+          "description": "Unofficial curated learning platform by the community",
+          "url": "https://sentienthub.netlify.app/why",
+          "type": "community",
+          "views": 892,
+          "difficulty": "beginner",
+          "estimatedTime": "20 min",
+          "isNew": true,
+          "isPopular": false
+        }
+      ]
+    }
+  ]
+}

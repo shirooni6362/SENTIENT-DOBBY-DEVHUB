@@ -1,0 +1,32 @@
+{
+  "overview": {
+    "totalProjects": 5,
+    "activeBuilders": 5,
+    "totalFrameworks": 3,
+    "apiCallsToday": 1245,
+    "newThisWeek": 2,
+    "newThisMonth": 5
+  },
+  "trending": [
+    {
+      "category": "Educational",
+      "count": 1,
+      "trend": "up"
+    },
+    {
+      "category": "Bots",
+      "count": 1,
+      "trend": "stable"
+    },
+    {
+      "category": "Tools",
+      "count": 2,
+      "trend": "up"
+    }
+  ],
+  "growthData": [
+    { "month": "2025-06", "projects": 1 },
+    { "month": "2025-07", "projects": 3 },
+    { "month": "2025-08", "projects": 5 }
+  ]
+}

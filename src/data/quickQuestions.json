@@ -1,0 +1,31 @@
+{
+  "categories": [
+    {
+      "name": "Getting Started",
+      "questions": [
+        "How do I get a Fireworks API key?",
+        "What's the easiest way to build my first agent?",
+        "How do I set up the ROMA framework?",
+        "Where can I find code examples?"
+      ]
+    },
+    {
+      "name": "Common Issues",
+      "questions": [
+        "How to fix ROMA backend connection issues?",
+        "My API key isn't working, what should I do?",
+        "How do I deploy to Vercel?",
+        "What's the difference between Discord bot and user account?"
+      ]
+    },
+    {
+      "name": "Best Practices",
+      "questions": [
+        "How should I secure my API keys?",
+        "What's the best framework for beginners?",
+        "Should users provide their own API keys?",
+        "How do I give credit for forked projects?"
+      ]
+    }
+  ]
+}
